@@ -216,8 +216,8 @@ export default function EarthEmbeddings() {
     mapboxgl.accessToken = process.env.NEXT_PUBLIC_MAPBOX_ACCESS_TOKEN!;
     const map = new mapboxgl.Map({
       container: mapIdDiv,
-      zoom: 11,
-      center: [-3., 51.6],
+      zoom: 7,
+      center: [-1.804, 53.141],
       style: "mapbox://styles/mapbox/standard-satellite",
     });
     mapRef.current = map;
