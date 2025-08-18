@@ -15,6 +15,7 @@ dependencies = [
     "geojson~=3.2",
     "fsspec",
     "fastapi",
+    "uvicorn",
     "area",
     "tqdm",
     "redis",
