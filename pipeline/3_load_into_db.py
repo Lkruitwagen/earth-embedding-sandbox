@@ -10,7 +10,7 @@ from tqdm import tqdm
 
 logger = logging.getLogger()
 
-ZARR_ROOT = os.environ["ZARR_ROOT"]  # e.g. "gcs://my-bucket/embeddings.zarr"
+ZARR_ROOT = os.environ["reduced_archive"]  # e.g. "gcs://my-bucket/embeddings.zarr" # noqa: SIM112
 PROJECT = os.environ["GCP_PROJECT_ID"]
 EMB_DIM = 64
 METRIC_TYPE = os.getenv("METRIC_TYPE", "IP")  # or "L2"
