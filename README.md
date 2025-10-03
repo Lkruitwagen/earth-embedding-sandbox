@@ -1,6 +1,7 @@
 # Earth Embeddings Sandbox
 
-![Status](https://img.shields.io/badge/work%20in%20progress-ffae00)
+> [!NOTE]
+> This project has now been deactivated. You can still find the embeddings data extracted to GCS.
 
 A little project to extract [DeepMind's AlphaEarth](https://deepmind.google/discover/blog/alphaearth-foundations-helps-map-our-planet-in-unprecedented-detail/) embeddings, visualise them, and set up a vector database and UI for similarity search across the United Kingdom.
 
